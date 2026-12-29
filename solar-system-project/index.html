@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Our Solar System</title>
+    <style>
+        body{
+            margin: 25px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            🌍
+        </div>
+    </header>
+    <br>
+    <hr>
+
+    <main>
+        <section class="hero">
+            <h1>Explore Our Solar System <br> Through Data</h1>
+
+            <p>Understand the planets not just by name, but by 
+                measurable<br> facts. From size and mass to gravity and density,
+                this page breaks<br> down the solar system into a clear, data-driven way.
+            </p>
+            
+            <div class="hero-links">
+                <a href="#planetary-facts">Explore the data</a>
+
+                <a href="#contact">Contact us</a>
+            </div>
+        </section>
+        <br>
+        <hr>
+
+        <section class="video-section">
+            <h2>How Planetary Data helps Us Understand Space</h2>
+            <p>Planetary science goes beyond images. Comparing <b>mass,
+                diameter, gravity</b> and <b>density</b>,<br> we gain insight into
+                how planets form, behave and interact within the solar system.
+            </p>
+
+            <video width="800" height="400" autoplay muted loop>
+                <source src="media/solar-system.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+        <br>
+        <hr>
+
+        <section class="image-section">
+            <h2>Visualizing the Difference Between Planets</h2>
+            <p>Each planet in our solar system has unique physical
+                characteristics. Visual comparisons help highlight
+                how vastly<br> different terrestrial planets are from
+                gas giants and ice giants.
+            </p>
+
+            <figure>
+                <img src="images/solar-system.jpg"
+                alt="Illustration showing the planets in our solar system"
+                width="800" height="400">
+
+                <figcaption>
+                    A visual representation of the planets in our solar system.
+                </figcaption>
+            </figure>
+        </section>
+
+        <br>
+        <hr>
+
+        <section class="planetary-facts" id="planetary-facts">
+
+            <h2>Planetary Facts at a Glance</h2>
+
+            <p> Below is a comparative table of major planets in our solar system.
+                The data highlights key physical properties used by astronomers
+                and researchers worldwide.
+            </p>
+
+            <table border="1">
+                <caption>Data about the planets of our solar system (Planetary facts taken from Nasa)</caption>
+
+                <thead>
+                    <tr>
+                        <th colspan="2"></th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Mass (10^24kg)</th>
+                        <th scope="col">Diameter (km)</th>
+                        <th scope="col">Density (kg/m3)</th>
+                        <th scope="col">Gravity (m/s2)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th colspan="2" rowspan="4" scope="rowgroup">
+                            Terrestrial Planets
+                        </th>
+                        <th scope="row">Mercury</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Venus</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Earth</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Mars</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    
+                    <tr>
+                        <th rowspan="4" scope="rowgroup">Jovian<br>Planets</th>
+                        <th rowspan="2" scope="rowgroup">Gas Giants</th>
+                        <th scope="row">Jupiter</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Saturn</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    
+                    <tr>
+                        <th rowspan="2" scope="rowgroup">Ice Giants</th>
+                        <th scope="row">Uranus</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Neptune</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                    
+                    <tr>
+                        <th colspan="2" scope="rowgroup">Dwarf Planets</th>
+                        <th scope="row">Pluto</th>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <br>
+        <hr>
+
+        <section class="contact-section" id="contact">
+            <h2>Have Questions About Planetary Science?</h2>
+            <p>Interested in learning more about space, astronomy, or how planetary data is collected and analyzed?<br>
+                Reach out and we'll get back to you.
+            </p>
+
+            <form action="#" method="post">
+                <label for="fullname">Full Name*</label>
+                <br>
+                <input type="text" id="fullname" name="fullname" placeholder="Full name"
+                minlength="10" maxlength="20" required>
+
+                <br><br>
+
+                <label for="email">Email Address*</label>
+                <br>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+                <br><br>
+
+                <label for="city">City*</label>
+                <br>
+                <select id="city" name="city" required>
+                    <option value="">Choose city</option>
+                    <option value="kaduna">Kaduna</option>
+                    <option value="lagos">Lagos</option>
+                    <option value="abuja">Abuja</option>
+                    <option value="kano">Kano</option>
+                    <option value="jos">Jos</option>
+                    <option value="ibadan">Ibadan</option>
+                    <option value="port-harcourt">Port Harcourt</option>
+                    <option value="benin">Benin</option>
+                    <option value="enugu">Enugu</option>
+                    <option value="ilorin">Ilorin</option>
+                </select>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>How should we contact you?</legend>
+
+                        <input type="radio" id="phone-contact" name="contact" value="phone" required>
+                        <label for="phone-contact">Phone</label>
+
+                        <input type="radio" id="email-contact" name="contact" value="email">
+                        <label for="email-contact">Email</label>
+
+                        <input type="radio" id="both-contact" name="contact" value="both">
+                        <label for="both-contact">Both</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>How did you hear about us?</legend>
+
+                        <input type="checkbox" id="friend" name="source" value="friend">
+                        <label for="friend">Friend</label>
+
+                        <input type="checkbox" id="ts-academy" name="source" value="ts-academy">
+                        <label for="ts-academy">TS Academy</label>
+
+                        <input type="checkbox" id="others" name="source" value="others">
+                        <label for="others">Others</label>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <br>
+        <hr>
+
+        <section class="about" id="about">
+            <h2>About</h2>
+
+            <ul>
+                <li>Planetary Facts</li>
+                <br>
+                <li>Gallery</li>
+                <br>
+                <li>World Records</li>
+                <br>
+                <li>Guides</li>
+            </ul>
+        </section>
+        <br>
+        <hr>
+
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Explore Our Solar System. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms and Conditions</a>
+        </div>
+    </footer>
+    
+</body>
+</html>
